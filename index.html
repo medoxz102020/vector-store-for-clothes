@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر Vector</title>
+  <!-- استيراد مكتبة Bootstrap لتنسيق وتصميم سريع -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <!-- استيراد أيقونات Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <!-- استيراد Swiper CSS لسلايدر الصور -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <!-- ربط ملف التنسيقات الرئيسي الخاص بالموقع -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!--الهيدر: -->
+  <header>
+    <h1>Vector</h1> 
+    <nav>
+      <a href="#hero">الرئيسية</a>
+      <a href="#products">المنتجات</a>
+      <a href="#about">من نحن</a>
+      <a href="#" id="cart-btn" data-bs-toggle="modal" data-bs-target="#cartModal">
+        <i class="fa fa-shopping-cart"></i>
+        <span id="cart-count" class="badge bg-warning text-dark">0</span>
+      </a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>
+<!-- قسم من نحن:  -->
+  <section id="about">
+    <h2>من نحن</h2>
+    <p class="about-elegant">
+      متجر <span class="about-brand">Vector</span> هو وجهتك الأولى لأرقى الملابس الرجالية الرسمية والكاجوال.<br>
+      نحرص على تقديم أفضل الخامات وأحدث التصاميم لتناسب جميع الأذواق والمناسبات.<br>
+      فريقنا يسعى دائمًا لتوفير تجربة تسوق مميزة وسهلة لعملائنا الكرام.
+    </p>
+    <ul class="about-list about-list-elegant">
+      <li>تشكيلة واسعة من المنتجات الأصلية</li>
+      <li>خدمة عملاء على مدار الساعة</li>
+      <li>توصيل سريع لجميع المناطق</li>
+      <li>عروض وخصومات مستمرة</li>
+    </ul>
+    <table class="about-table about-table-elegant">
+      <tr><th>الموقع</th><td>صنعاء - اليمن</td></tr>
+
+    </table>
+  </section>
+
+<!-- Hero-->
+  <section id="hero">
+    <h2>Vector أهلاً بك في </h2>
+    <p>أرقى الملابس الرجالية الرسمية والكاجوال</p>
+    <a href="#products" class="btn">تسوق الآن</a>
+    <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#loginModal">تسجيل الدخول</a>
+    <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#registerModal">إنشاء حساب</a>
+  </section>
+  <!--قسم المنتجات -->
+  <section id="products">
+    <h2 class="gold-center">منتجاتنا</h2>
+    <div class="product-list">
+
+      <!--منتج 1:-->
+      <div class="product" data-sizes="S,M,L,XL" data-desc="قميص كلاسيك بخامة عالية الجودة وتصميم رسمي يناسب جميع المناسبات.">
+        <div class="product-slider" style="position:relative;">
+          <span class="badge-new">جديد</span>
+          <div class="swiper product-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./img/p1-1.jpg" alt="قميص كلاسيك"></div>
+              <div class="swiper-slide"><img src="./img/p1-1.jpg" alt="قميص كلاسيك 1"></div>
+              <div class="swiper-slide"><img src="./img/p1-2.jpg" alt="قميص كلاسيك 2"></div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>قميص كلاسيك</h3>
+          <p>السعر: 8000 ريال</p>
+          <div class="product-actions"  style="display:flex;flex-direction:row;align-items:center;gap:6px;margin-top:8px;">
+            <select class="form-select product-size">
+              <option value="">اختر المقاس</option>
+              <option value="S">S</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+            <button class="btn btn-info product-details" type="button">تفاصيل</button>
+            <button class="btn btn-success add-to-cart">أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+
+            <!--منتج 2:-->
+      <div class="product" data-sizes="S,M,L,XL" data-desc="قميص كلاسيك بخامة عالية الجودة وتصميم رسمي يناسب جميع المناسبات.">
+        <div class="product-slider">
+          <div class="swiper product-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./img/p4-1.jpg" alt="قميص كلاسيك"></div>
+              <div class="swiper-slide"><img src="./img/p4-2.jpg" alt="قميص كلاسيك 1"></div>
+              <div class="swiper-slide"><img src="./img/p4-3.jpg" alt="قميص كلاسيك 2"></div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>قميص كلاسيك</h3>
+          <p>السعر: 9000 ريال</p>
+          <div class="product-actions" style="display:flex;flex-direction:row;align-items:center;gap:6px;margin-top:8px;">
+            <select class="form-select product-size">
+              <option value="">اختر المقاس</option>
+              <option value="S">S</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+            <button class="btn btn-info product-details" type="button">تفاصيل</button>
+            <button class="btn btn-success add-to-cart">أضف للسلة</button>
+          </div>
+        </div>
+      </div> 
+      
+                  <!--منتج 3:-->
+      <div class="product" data-sizes="S,M,L,XL" data-desc="قميص كلاسيك بخامة عالية الجودة وتصميم رسمي يناسب جميع المناسبات.">
+        <div class="product-slider">
+          <div class="swiper product-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./img/p6-1.jpg" alt="قميص كلاسيك"></div>
+              <div class="swiper-slide"><img src="./img/p6-2.jpg" alt="قميص كلاسيك 1"></div>
+              <div class="swiper-slide"><img src="./img/p6-3.jpg" alt="قميص كلاسيك 2"></div>
+              <div class="swiper-slide"><img src="./img/p6-4.jpg" alt="قميص كلاسيك 2"></div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>قميص شبابي</h3>
+          <p>السعر: 8000 ريال</p>
+          <div class="product-actions" style="display:flex;flex-direction:row;align-items:center;gap:6px;margin-top:8px;">
+            <select class="form-select product-size">
+              <option value="">اختر المقاس</option>
+              <option value="S">S</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+            <button class="btn btn-info product-details" type="button">تفاصيل</button>
+            <button class="btn btn-success add-to-cart">أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+
+            <!--منتج 4:-->
+      <div class="product" data-sizes="S,M,L,XL" data-desc="قميص كلاسيك بخامة عالية الجودة وتصميم رسمي يناسب جميع المناسبات.">
+        <div class="product-slider">
+          <div class="swiper product-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./img/p5-1.jpg" alt="قميص كلاسيك"></div>
+              <div class="swiper-slide"><img src="./img/p5-1.jpg" alt="قميص كلاسيك 1"></div>
+              <div class="swiper-slide"><img src="./img/p5-2.jpg" alt="قميص كلاسيك 2"></div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>قميص تركي كاروهات</h3>
+          <p>السعر: 12000 ريال</p>
+          <div class="product-actions" style="display:flex;flex-direction:row;align-items:center;gap:6px;margin-top:8px;">
+            <select class="form-select product-size">
+              <option value="">اختر المقاس</option>
+              <option value="S">S</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+            <button class="btn btn-info product-details" type="button">تفاصيل</button>
+            <button class="btn btn-success add-to-cart">أضف للسلة</button>
+          </div>
+        </div>
+      </div> 
+
+               <!--منتج 5:-->
+      <div class="product" data-sizes="S,M,L,XL" data-desc="جاكت صيفي وجهين كلاسيك بخامة عالية الجودة وتصميم رسمي يناسب جميع المناسبات.">
+        <div class="product-slider">
+          <div class="swiper product-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./img/p7-1.jpg" alt="قميص كلاسيك"></div>
+              <div class="swiper-slide"><img src="./img/p7-2.jpg" alt="قميص كلاسيك 1"></div>
+              <div class="swiper-slide"><img src="./img/p7-4.jpg" alt="قميص كلاسيك 2"></div>
+              <div class="swiper-slide"><img src="./img/p7-4.jpg" alt="قميص كلاسيك 2"></div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>جاكت وجهين صيفي </h3>
+          <p>السعر: 16000 ريال</p>
+          <div class="product-actions" style="display:flex;flex-direction:row;align-items:center;gap:6px;margin-top:8px;">
+            <select class="form-select product-size">
+              <option value="">اختر المقاس</option>
+              <option value="S">S</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+            <button class="btn btn-info product-details" type="button">تفاصيل</button>
+            <button class="btn btn-success add-to-cart">أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+
+            <!--منتج6:-->
+      <div class="product" data-sizes="S,M,L,XL" data-desc="تيشيرت تركي بخامة عالية الجودة وتصميم رسمي يناسب جميع المناسبات.">
+        <div class="product-slider">
+          <div class="swiper product-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./img/p2-1.jpg" alt="قميص كلاسيك"></div>
+              <div class="swiper-slide"><img src="./img/p2-2.jpg" alt="قميص كلاسيك 1"></div>
+              <div class="swiper-slide"><img src="./img/p2-3.jpg" alt="قميص كلاسيك 2"></div>
+              <div class="swiper-slide"><img src="./img/p2-4.jpg" alt="قميص كلاسيك 3"></div>
+              <div class="swiper-slide"><img src="./img/p2-5.jpg" alt="قميص كلاسيك 4"></div>
+              <div class="swiper-slide"><img src="./img/p2-6.jpg" alt="قميص كلاسيك 5"></div>
+              <div class="swiper-slide"><img src="./img/p2-7.jpg" alt="قميص كلاسيك 6"></div>
+              <div class="swiper-slide"><img src="./img/p2-8.jpg" alt="قميص كلاسيك 7"></div>
+              <div class="swiper-slide"><img src="./img/p2-9.jpg" alt="قميص كلاسيك 8"></div>
+              <div class="swiper-slide"><img src="./img/p2-10.jpg" alt="قميص كلاسيك 9"></div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3> تيشيرت تركي</h3>
+          <p>السعر: 8000 ريال</p>
+          <div class="product-actions" style="display:flex;flex-direction:row;align-items:center;gap:6px;margin-top:8px;">
+            <select class="form-select product-size">
+              <option value="">اختر المقاس</option>
+              <option value="S">S</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+            <button class="btn btn-info product-details" type="button">تفاصيل</button>
+            <button class="btn btn-success add-to-cart">أضف للسلة</button>
+          </div>
+        </div>
+      </div>      
+
+      <!--منتج7:-->
+      <div class="product" data-sizes="S,M,L,XL" data-desc="قميص كلاسيك بخامة عالية الجودة وتصميم رسمي يناسب جميع المناسبات.">
+        <div class="product-slider">
+          <div class="swiper product-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./img/p3.jpg" alt="قميص كلاسيك"></div>
+              <div class="swiper-slide"><img src="./img/p3-1.jpg" alt="قميص كلاسيك 1"></div>
+              <div class="swiper-slide"><img src="./img/p3-2.jpg" alt="قميص كلاسيك 2"></div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>قميص تركي </h3>
+          <p>السعر: 13000 ريال</p>
+          <div class="product-actions" style="display:flex;flex-direction:row;align-items:center;gap:6px;margin-top:8px;">
+            <select class="form-select product-size">
+              <option value="">اختر المقاس</option>
+              <option value="S">S</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+            <button class="btn btn-info product-details" type="button">تفاصيل</button>
+            <button class="btn btn-success add-to-cart">أضف للسلة</button>
+          </div>
+        </div>
+      </div>      
+
+      <!-- 8: تيشيرت كاجوال -->
+      <div class="product" data-sizes="M,L,XL" data-desc="بلوفر بولو كاجوال مريح وأنيق مناسب للاجواء البارد">
+        <div class="product-slider">
+          <div class="swiper product-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./img/n3.png" alt="بلوفر  كاجوال"></div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>بلوفر كاجوال</h3>
+          <p>السعر: 8000 ريال</p>
+          <div class="product-actions">
+            <select class="form-select product-size">
+              <option value="">اختر المقاس</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+            <button class="btn btn-info product-details" type="button">تفاصيل</button>
+            <button class="btn btn-success add-to-cart">أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+  
+            <!--منتج 2:-->
+      <div class="product" data-sizes="S,M,L,XL" data-desc="قميص كلاسيك بخامة عالية الجودة وتصميم رسمي يناسب جميع المناسبات.">
+        <div class="product-slider">
+          <div class="swiper product-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./img/p8.jpg" alt="قميص كلاسيك"></div>
+              <div class="swiper-slide"><img src="./img/p8-1.jpg" alt="قميص كلاسيك 1"></div>
+              <div class="swiper-slide"><img src="./img/p8-2.jpg" alt="قميص كلاسيك 2"></div>
+              <div class="swiper-slide"><img src="./img/p8-3.jpg" alt="قميص كلاسيك 2"></div>
+              <div class="swiper-slide"><img src="./img/p8-4.jpg" alt="قميص كلاسيك 2"></div>
+        
+            </div>
+
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>قميص تركي كلاسيك</h3>
+          <p>السعر: 11000 ريال</p>
+          <div class="product-actions" style="display:flex;flex-direction:row;align-items:center;gap:6px;margin-top:8px;">
+            <select class="form-select product-size">
+              <option value="">اختر المقاس</option>
+              <option value="S">S</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+            <button class="btn btn-info product-details" type="button">تفاصيل</button>
+            <button class="btn btn-success add-to-cart">أضف للسلة</button>
+          </div>
+        </div>
+      </div> 
+
+      <!-- منتج 9: تيشيرت كاجوال -->
+      <div class="product" data-sizes="M,L,XL" data-desc="تيشيرت كاجوال مريح وأنيق مناسب للاستخدام اليومي.">
+        <div class="product-slider">
+          <div class="swiper product-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./img/n2.png" alt="تيشيرت كاجوال"></div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>تيشيرت كاجوال</h3>
+          <p>السعر: 8000 ريال</p>
+          <div class="product-actions" style="display:flex;flex-direction:row;align-items:center;gap:6px;margin-top:8px;">
+            <select class="form-select product-size">
+              <option value="">اختر المقاس</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+            <button class="btn btn-info product-details" type="button">تفاصيل</button>
+            <button class="btn btn-success add-to-cart">أضف للسلة</button>
+          </div>
+        </div>
+      </div>      
+
+      <!-- منتج10: بدلة رسمية -->
+      <div class="product" data-sizes="50,52,54,56" data-desc="بدلة رسمية فاخرة تناسب المناسبات الخاصة والاجتماعات الرسمية.">
+        <div class="product-slider">
+          <div class="swiper product-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./img/n1.jpg" alt="بدلة رسمية"></div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>بدلة رسمية</h3>
+          <p>السعر:40000 ريال</p>
+          <div class="product-actions" >
+            <select class="form-select product-size">
+              <option value="">اختر المقاس</option>
+              <option value="50">50</option>
+              <option value="52">52</option>
+              <option value="54">54</option>
+              <option value="56">56</option>
+            </select>
+            <button class="btn btn-info product-details" type="button">تفاصيل</button>
+            <button class="btn btn-success add-to-cart">أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+
+  
+  <!-- نافذة السلة: تعرض المنتجات المختارة وجدول السلة -->
+  <div class="modal fade custom-modal" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true" data-bs-backdrop="true" data-bs-keyboard="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="cartModalLabel">سلة التسوق</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body">
+          <div id="empty-cart-msg" class="text-center text-muted">سلتك فارغة</div>
+          <div id="cart-items-area" style="display:none;">
+            <table class="table table-bordered align-middle text-center">
+              <thead class="table-dark">
+                <tr>
+                  <th>الصورة</th>
+                  <th>اسم المنتج</th>
+                  <th>السعر</th>
+                  <th>المقاس</th>
+                  <th>حذف</th>
+                </tr>
+              </thead>
+              <tbody id="cart-items"></tbody>
+            </table>
+            <div class="text-end fw-bold">المجموع: <span id="cart-total">0</span> ريال</div>
+            <button class="btn btn-success mt-3 w-100" id="checkout-btn">الدفع</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- قسم التواصل: -->
+  <section id="contact">
+    <h2>تواصل معنا</h2>
+    <p>نحن سعداء بخدمتك. يمكنك التواصل معنا عبر النموذج أو المعلومات التالية:</p>
+    <div class="contact-info">
+      <p><i class="fa-solid fa-location-dot" style="color:#ffde59;margin-left:6px;"></i> صنعاء – شارع القصر الجمهوري</p>
+      <p><a href="https://wa.me/967779043388" target="_blank"><i class="fab fa-whatsapp" style="color:#25d366;margin-left:6px;"></i> 77 90 433 88</a></p>
+      <p><a href="mailto:info@vector.com"><i class="fa-solid fa-envelope" style="color:#ffde59;margin-left:6px;"></i> info@vector.com</a></p>
+    </div>
+    <!-- نموذج تواصل بسيط -->
+    <form class="contact-form">
+      <input type="text" placeholder="الاسم الكامل" required>
+      <input type="email" placeholder="البريد الإلكتروني" required>
+      <textarea placeholder="رسالتك" required></textarea>
+      <button class="btn btn-success mt-3 w-100" type="submit">إرسال</button>
+    </form>
+  </section>
+  <!-- النوافذ المنبثقة: تسجيل الدخول، إنشاء حساب، تفاصيل المنتج -->
+  <div class="modal fade custom-modal" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="loginModalLabel">تسجيل الدخول</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body">
+          <form id="loginForm">
+            <div class="mb-3">
+              <label for="loginEmail" class="form-label">البريد الإلكتروني</label>
+              <input type="email" class="form-control" id="loginEmail" required>
+            </div>
+            <div class="mb-3">
+              <label for="loginPassword" class="form-label">كلمة المرور</label>
+              <input type="password" class="form-control" id="loginPassword" required minlength="6">
+            </div>
+            <button type="submit" class="btn btn-success w-100">دخول</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- نافذة إنشاء حساب -->
+  <div class="modal fade custom-modal" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="registerModalLabel">إنشاء حساب جديد</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body">
+          <form id="registerForm">
+            <div class="mb-3">
+              <label for="registerName" class="form-label">الاسم الكامل</label>
+              <input type="text" class="form-control" id="registerName" required minlength="3">
+            </div>
+            <div class="mb-3">
+              <label for="registerEmail" class="form-label">البريد الإلكتروني</label>
+              <input type="email" class="form-control" id="registerEmail" required>
+            </div>
+            <div class="mb-3">
+              <label for="registerPassword" class="form-label">كلمة المرور</label>
+              <input type="password" class="form-control" id="registerPassword" required minlength="6">
+            </div>
+            <button type="submit" class="btn btn-success w-100">إنشاء حساب</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- نافذة تفاصيل المنتج المنبثقة -->
+  <div class="modal fade custom-modal" id="productDetailsModal" tabindex="-1" aria-labelledby="productDetailsLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productDetailsLabel">تفاصيل المنتج</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body" id="productDetailsBody">
+          <!-- تفاصيل المنتج ستظهر هنا ديناميكياً -->
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- الفوتر: حقوق النشر وروابط التواصل الاجتماعي -->
+  <footer>
+    <p>© 2025 Vector | جميع الحقوق محفوظة.</p>
+    <div class="social">
+      <a href="https://www.facebook.com/share/16xtH7CPDf/" title="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/victor_wear1?igsh=a2pwaWNldjZkbHhk" title="إنستغرام"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/967779043388" title="واتساب"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </footer>
+  <!-- روابط الجافاسكريبت: jQuery, Bootstrap, Swiper, ملف السكريبتات -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script src="./js/script.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // سلايدر المنتجات الرئيسي (قسم المنتجات)
+      new Swiper('.swiper:not(.product-swiper)', {
+        loop: true,
+        pagination: { el: '.swiper-pagination', clickable: true },
+        navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+        autoplay: { delay: 2500, disableOnInteraction: false },
+      });
+      // سلايدر الألوان/الصور داخل المنتج
+      document.querySelectorAll('.product-swiper').forEach(function(el) {
+        new Swiper(el, {
+          loop: true,
+          pagination: { el: el.querySelector('.swiper-pagination'), clickable: true },
+          autoplay: { delay: 2000, disableOnInteraction: false },
+        });
+      });
+    });
+  </script>
+</body>
+</html>
+
+
+
